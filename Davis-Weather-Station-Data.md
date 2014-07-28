@@ -16,7 +16,7 @@ Libraries
 * Ethernet - Standard Arduino library that needs to be modified
 * w5100 - Standard Arduino library that needs to be modified 
 
-All the hard work to make this possible was done by a guy named DeKay and you can find his many [blog posts](https://github.com/Scott216/Weather_Station_Data/wiki/DeKay-Blog-Posts) on decoding the Davis protocols [madscientistlabs.blogspot.com](http://madscientistlabs.blogspot.com/).
+All the hard work to make this possible was done by a guy named DeKay and you can find his many [blog posts](DeKay Blog Posts) on decoding the Davis protocols [madscientistlabs.blogspot.com](http://madscientistlabs.blogspot.com/).
 
 Two changes needed to be made to the standard Ethernet and w5100 libraries.  First was to add a feature where the sketch could define a slave select (SS) pin.  The standard Arduino library hard coded pin D10 for this, but the Moteino used D10 as the slave select for the radio.  Second change was to temporarily disable interrupts while the Ethernet module was uploading data.  There was a problem where interrupts from the DavisRFM69 library was interfering with the Ethernet communication and the program was crashing. 
 
