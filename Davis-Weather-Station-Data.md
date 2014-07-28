@@ -1,8 +1,8 @@
 ### Upload weather station data to Weather Underground
 
-This project receives the wireless data that's transmitted by [Davis Vantage Pro](http://www.davisnet.com/weather/products/vantage-pro-professional-weather-stations.asp) wireless weather station (aka ISS - Integrated Sensor Suite) and then sends it to Weather Underground's Personal Weather Station (PWS) network.  
+This project receives the wireless data that's transmitted by [Davis Vantage Pro](http://www.davisnet.com/weather/products/vantage-pro-professional-weather-stations.asp) wireless weather station (aka ISS - Integrated Sensor Suite) and then sends it to Weather Underground's [Personal Weather Station](http://www.wunderground.com/weatherstation/index.asp) (PWS) network.  
 
-Typically the way someone would send data to Weather Underground would be to purchase an adapter that connects the Davis console to a PC. Then software on the PC would upload the data to Weather Underground.  
+Typically the way someone would send data to Weather Underground is to use a special adapter that connects the Davis console to a PC. Then [software](http://www.davisnet.com/weather/products/weather_product.asp?pnum=06510USB) on the PC would upload the data to Weather Underground.  
 
 Main Hardware: 
 * [Moteino Transceiver R4](https://lowpowerlab.com/shop/index.php?_route_=moteino-r4), RFM69W, 868/915Mhz, (you don't need the  Flash chip option).  This is basically an [Arduino](http://www.arduino.cc/) Uno and a radio transceiver on the same board.  You can program it with the Arduino IDE.
