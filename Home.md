@@ -11,7 +11,7 @@ Typically the way someone would send data to Weather Underground is to use a spe
 * Optionally: I have some LEDs to indicate: Power, received good packet from ISS, received bad packet from ISS, successfully uploaded data to Weather Underground
 
 **Libraries**
-* [DavisRFM69](https://github.com/dekay/DavisRFM69)
+* [DavisRFM69](https://github.com/dekay/DavisRFM69) - Library that decodes ISS wireless data
 * [RFM69registers.h](https://raw.githubusercontent.com/LowPowerLab/RFM69/master/RFM69registers.h)
 * Ethernet - Standard Arduino library that needs to be modified
 * w5100 - Standard Arduino library that needs to be modified 
