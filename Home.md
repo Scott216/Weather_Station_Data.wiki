@@ -19,6 +19,7 @@ Typically the way someone would send data to Weather Underground is to use a spe
 All the hard work to make this possible was done by a guy named DeKay and you can find his many [blog posts](DeKay Blog Posts) on decoding the Davis protocols here: [madscientistlabs.blogspot.com](http://madscientistlabs.blogspot.com/).
 
 A couple changes needed to be made to the standard Arduino v1.05 Ethernet and w5100 libraries.  First was to add a feature where the sketch could define a slave select (SS) pin.  The standard Arduino library hard coded pin D10 for this, but the Moteino used D10 as the slave select for the radio.  Second change was to temporarily disable interrupts while the Ethernet module was uploading data.  There was a problem where interrupts from the DavisRFM69 library was interfering with the Ethernet communication and the program was crashing. The modified files are [here in my repo](https://github.com/Scott216/Weather_Station_Data/tree/master/Ethernet%20Lib).<br>
+I did notice the modified Ethernet/W5100 files cause a problem with one of my sketches - [water leak detector](https://github.com/Scott216/Leak_Detector).  I haven't narrowed down what exactly the cause it yet. <br>
 The standard Arduino Ethernet and w5100 files that you need to replace are located: <br>
 **Windows:** <bR>
 C:\Program Files(x86)\Arduino\libraries\Ethernet\ <br>
