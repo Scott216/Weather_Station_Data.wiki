@@ -13,8 +13,9 @@ Typically the way someone would send data to Weather Underground is to use a spe
 **Libraries**
 * [DavisRFM69](https://github.com/dekay/DavisRFM69) - Library that decodes ISS wireless data
 * [RFM69registers.h](https://raw.githubusercontent.com/LowPowerLab/RFM69/master/RFM69registers.h)
-* Ethernet - Standard Arduino library that needs to be modified
-* w5100 - Standard Arduino library that needs to be modified 
+* Modified Ethernet & w5100 library - [SurferTim](http://forum.arduino.cc/index.php?action=profile;u=49379) (on the Arduino Forum) modified the Ethernet.h/cpp and w5100.h/cpp files so the user can choose a different slave select pin.  Files can be found here: 
+** [Arduino 1.0.5, 1.0.6](http://forum.arduino.cc/index.php?topic=217423.msg1881620#msg1881620)
+** [Arduino 1.5.8](http://forum.arduino.cc/index.php?topic=217423.msg1962182#msg1962182)
 
 All the hard work to make this possible was done by a guy named DeKay and you can find his many [blog posts](DeKay Blog Posts) on decoding the Davis protocols here: [madscientistlabs.blogspot.com](http://madscientistlabs.blogspot.com/).
 
